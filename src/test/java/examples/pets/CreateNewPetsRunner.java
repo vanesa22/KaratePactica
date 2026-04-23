@@ -6,7 +6,7 @@ public class CreateNewPetsRunner {
     @Karate.Test
     Karate createPet() {
   //  return Karate.run("createNewPets").relativeTo(getClass());
-      return Karate.run("createNewPets", "deletePets").relativeTo(getClass());
-//        return Karate.run().relativeTo(getClass());
+//      return Karate.run("createNewPets", "deletePets").relativeTo(getClass());
+        return Karate.run().relativeTo(getClass());
     }
 }
