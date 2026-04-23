@@ -1,0 +1,7 @@
+examples\pets\ejemploPetsRunner.class
+examples\ExamplesTest.class
+examples\users\UserRunner.class
+examples\pets\DeletePetsRunner.class
+examples\pets\UpdatePetsRunner.class
+examples\pets\CreateNewPetsRunner.class
+examples\pets\searchPestRunner.class
